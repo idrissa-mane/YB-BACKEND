@@ -1,0 +1,3557 @@
+{
+  "version": 0.6,
+  "generator": "Overpass API 0.7.62.11 87bfad18",
+  "osm3s": {
+    "timestamp_osm_base": "2026-06-17T10:32:40Z",
+    "timestamp_areas_base": "2026-05-12T07:36:16Z",
+    "copyright": "The data included in this document is from www.openstreetmap.org. The data is made available under ODbL."
+  },
+  "elements": [
+
+{
+  "type": "node",
+  "id": 27565045,
+  "lat": 14.6934250,
+  "lon": -17.4479380,
+  "tags": {
+    "admin_level": "2",
+    "alt_name:ar": "دكار",
+    "capital": "yes",
+    "ele": "10",
+    "name": "Dakar",
+    "name:am": "ዳካር",
+    "name:ar": "داكار",
+    "name:arz": "داكار",
+    "name:ba": "Дакар",
+    "name:be": "Дакар",
+    "name:bg": "Дакар",
+    "name:bm": "Dakaro",
+    "name:bn": "ডাকার",
+    "name:bo": "ཌ་ཀར།",
+    "name:br": "Dakar",
+    "name:ca": "Dakar",
+    "name:ce": "Дакар",
+    "name:ckb": "داکار",
+    "name:cs": "Dakar",
+    "name:cv": "Дакар",
+    "name:de": "Dakar",
+    "name:el": "Ντακάρ",
+    "name:en": "Dakar",
+    "name:eo": "Dakaro",
+    "name:es": "Dakar",
+    "name:fa": "داکار",
+    "name:fr": "Dakar",
+    "name:ga": "Dacár",
+    "name:gcf": "Dakar",
+    "name:gl": "Dacar - Dakar",
+    "name:he": "דקאר",
+    "name:hi": "डकार",
+    "name:ht": "Daka",
+    "name:hu": "Dakar",
+    "name:hy": "Դակար",
+    "name:is": "Dakar",
+    "name:it": "Dakar",
+    "name:ja": "ダカール",
+    "name:ka": "დაკარი",
+    "name:kk": "Дакар",
+    "name:km": "ដាកា",
+    "name:kn": "ಡಕಾರ್",
+    "name:ko": "다카르",
+    "name:ku": "Dakar",
+    "name:ky": "Дакар",
+    "name:lt": "Dakaras",
+    "name:lv": "Dakara",
+    "name:mk": "Дакар",
+    "name:ml": "ഡാക്കർ",
+    "name:mr": "डकार",
+    "name:mrj": "Дакар",
+    "name:nl": "Dakar",
+    "name:no": "Dakar",
+    "name:oc": "Dakar",
+    "name:os": "Дакар",
+    "name:pa": "ਡਾਕਾਰ",
+    "name:pl": "Dakar",
+    "name:pnb": "ڈا کار",
+    "name:ps": "داکار",
+    "name:pt": "Dacar",
+    "name:ru": "Дакар",
+    "name:sd": "ڊاڪار",
+    "name:so": "Dhakar",
+    "name:sq": "Dakari",
+    "name:sr": "Дакар",
+    "name:sv": "Dakar",
+    "name:ta": "டக்கார்",
+    "name:tg": "Дакар",
+    "name:th": "ดาการ์",
+    "name:tr": "Dakar",
+    "name:udm": "Дакар",
+    "name:ug": "داكار",
+    "name:uk": "Дакар",
+    "name:ur": "ڈاکار",
+    "name:vo": "Ndakaaru",
+    "name:wal": "Dakaare",
+    "name:wo": "Ndakaaru",
+    "name:yi": "דאקאר",
+    "name:zh": "达喀尔",
+    "place": "city",
+    "population": "2396800",
+    "population:date": "2011",
+    "source:name:br": "ofis publik ar brezhoneg",
+    "source:name:oc": "Lo Congrès",
+    "wikidata": "Q3718",
+    "wikipedia": "en:Dakar"
+  }
+},
+{
+  "type": "node",
+  "id": 249167293,
+  "lat": 16.0280445,
+  "lon": -16.5048686,
+  "tags": {
+    "admin_level": "4",
+    "capital": "4",
+    "name": "Saint-Louis",
+    "name:ar": "سانت لويس",
+    "name:en": "Saint-Louis",
+    "name:he": "סן-לואי",
+    "name:ko": "생루이",
+    "name:ru": "Сен-Луи",
+    "name:uk": "Сен-Луї",
+    "name:wo": "Ndar",
+    "place": "city",
+    "population": "176000",
+    "postal_code": "32000",
+    "wikidata": "Q273779",
+    "wikipedia": "fr:Saint-Louis (Sénégal)"
+  }
+},
+{
+  "type": "node",
+  "id": 249742121,
+  "lat": 14.6545620,
+  "lon": -16.2278220,
+  "tags": {
+    "admin_level": "4",
+    "alt_name": "Ndiarem",
+    "alt_name:ar": "ديوربيل;ديوربِل",
+    "capital": "5",
+    "ele": "7",
+    "name": "Diourbel",
+    "name:ar": "ديوربل",
+    "name:ko": "디우르벨",
+    "name:ru": "Диурбель",
+    "name:ur": "دیوربیل",
+    "name:zh": "久尔贝勒",
+    "place": "city",
+    "population": "100445",
+    "wikidata": "Q910973",
+    "wikipedia": "fr:Diourbel"
+  }
+},
+{
+  "type": "node",
+  "id": 249742347,
+  "lat": 14.3339650,
+  "lon": -16.4042190,
+  "tags": {
+    "admin_level": "4",
+    "capital": "4",
+    "name": "Fatick",
+    "name:ar": "فتيك",
+    "name:ko": "파티크",
+    "name:ru": "Фатик",
+    "place": "city",
+    "postal_code": "24600",
+    "wikidata": "Q430470",
+    "wikipedia": "fr:Fatick"
+  }
+},
+{
+  "type": "node",
+  "id": 249743823,
+  "lat": 15.6118551,
+  "lon": -16.2233275,
+  "tags": {
+    "admin_level": "4",
+    "alt_name": "Luga",
+    "alt_name:ar": "لوجا",
+    "capital": "4",
+    "is_in": "Senegal",
+    "name": "Louga",
+    "name:ar": "لوغا",
+    "name:fa": "لوگا",
+    "name:ko": "루가",
+    "name:lt": "Luga",
+    "name:ru": "Луга",
+    "name:ur": "لؤگا",
+    "place": "city",
+    "population": "82884",
+    "wikidata": "Q280243",
+    "wikipedia": "fr:Louga"
+  }
+},
+{
+  "type": "node",
+  "id": 249744563,
+  "lat": 15.6565630,
+  "lon": -13.2559160,
+  "tags": {
+    "admin_level": "4",
+    "alt_name:ar": "ماتام",
+    "capital": "4",
+    "name": "Matam",
+    "name:ar": "ماتم",
+    "name:de": "Matam",
+    "name:en": "Matam",
+    "name:es": "Matam",
+    "name:fr": "Matam",
+    "name:ru": "Матам",
+    "place": "city",
+    "wikidata": "Q396015",
+    "wikipedia": "fr:Matam (Sénégal)"
+  }
+},
+{
+  "type": "node",
+  "id": 249744836,
+  "lat": 13.7692585,
+  "lon": -13.6682901,
+  "tags": {
+    "admin_level": "4",
+    "capital": "4",
+    "is_in": "Senegal",
+    "name": "Tambacounda",
+    "name:ar": "تامباكوندا",
+    "name:en": "Tambacounda",
+    "name:ko": "탐바쿤다",
+    "name:ru": "Тамбакунда",
+    "place": "city",
+    "population": "78800",
+    "wikidata": "Q977305",
+    "wikipedia": "fr:Tambacounda"
+  }
+},
+{
+  "type": "node",
+  "id": 281170165,
+  "lat": 14.9183011,
+  "lon": -17.1193122,
+  "tags": {
+    "capital": "8",
+    "ele": "8",
+    "is_in": "Thiès",
+    "name": "Kayar",
+    "place": "town",
+    "population": "18010",
+    "postal_code": "20012",
+    "wikidata": "Q3194399",
+    "wikipedia": "fr:Kayar"
+  }
+},
+{
+  "type": "node",
+  "id": 281170836,
+  "lat": 14.7164170,
+  "lon": -17.2738440,
+  "tags": {
+    "is_in:department": "Rufisque",
+    "is_in:state": "Dakar",
+    "name": "Rufisque",
+    "name:ar": "روفسك",
+    "name:ko": "뤼피스크",
+    "place": "city",
+    "wikidata": "Q1019424",
+    "wikipedia": "en:Rufisque"
+  }
+},
+{
+  "type": "node",
+  "id": 281171041,
+  "lat": 14.7515440,
+  "lon": -17.3964130,
+  "tags": {
+    "is_in:department": "Pikine",
+    "is_in:state": "Dakar",
+    "name": "Pikine",
+    "name:ar": "بيكين",
+    "name:fa": "پیکین",
+    "name:fr": "Pikine",
+    "name:gcf": "Pikin",
+    "name:he": "פיכין",
+    "name:ko": "피킨",
+    "place": "city",
+    "wikidata": "Q1273644",
+    "wikipedia": "fr:Pikine"
+  }
+},
+{
+  "type": "node",
+  "id": 281177216,
+  "lat": 14.7702196,
+  "lon": -17.0611162,
+  "tags": {
+    "ele": "18",
+    "name": "Pout",
+    "place": "town",
+    "wikidata": "Q3400742",
+    "wikipedia": "fr:Pout (Sénégal)"
+  }
+},
+{
+  "type": "node",
+  "id": 281177674,
+  "lat": 15.1359847,
+  "lon": -16.8812178,
+  "tags": {
+    "is_in": "Thiès",
+    "name": "Mboro",
+    "place": "town",
+    "wikidata": "Q3303551",
+    "wikipedia": "fr:Mboro"
+  }
+},
+{
+  "type": "node",
+  "id": 281181818,
+  "lat": 15.4800470,
+  "lon": -16.3401690,
+  "tags": {
+    "is_in": "Louga",
+    "name": "Guéoul",
+    "place": "town",
+    "source": "Microsoft Bing satellite imagery 2012",
+    "wikidata": "Q3122437",
+    "wikipedia": "fr:Guéoul"
+  }
+},
+{
+  "type": "node",
+  "id": 281182572,
+  "lat": 15.3740060,
+  "lon": -16.4497224,
+  "tags": {
+    "capital": "5",
+    "name": "Kébémer",
+    "place": "town",
+    "population": "15585",
+    "source": "Microsoft Bing satellite imagery 2012",
+    "wikidata": "Q3201090",
+    "wikipedia": "fr:Kébémer"
+  }
+},
+{
+  "type": "node",
+  "id": 281184145,
+  "lat": 15.1129550,
+  "lon": -16.6311210,
+  "tags": {
+    "capital": "7",
+    "is_in": "Thiès",
+    "name": "Meckhe",
+    "place": "town",
+    "population": "30000",
+    "wikidata": "Q2981190",
+    "wikipedia": "fr:Meckhe"
+  }
+},
+{
+  "type": "node",
+  "id": 281184756,
+  "lat": 14.9515070,
+  "lon": -16.8128680,
+  "tags": {
+    "capital": "5",
+    "is_in": "Thiès, Senegal",
+    "name": "Tivaouane",
+    "place": "town",
+    "wikidata": "Q1153620",
+    "wikipedia": "en:Tivaouane"
+  }
+},
+{
+  "type": "node",
+  "id": 286750662,
+  "lat": 14.5826220,
+  "lon": -17.0348320,
+  "tags": {
+    "name": "Sindia",
+    "place": "town",
+    "postal_code": "23000",
+    "source": "Microsoft Bing satellite imagery 2012",
+    "wikidata": "Q3484887"
+  }
+},
+{
+  "type": "node",
+  "id": 286752859,
+  "lat": 14.4207396,
+  "lon": -16.9714840,
+  "tags": {
+    "is_in:state": "Thiès",
+    "name": "M'bour",
+    "name:ar": "امبور",
+    "name:bg": "Мбур",
+    "name:de": "M’bour",
+    "name:eo": "Mbur",
+    "name:es": "M'Bour",
+    "name:eu": "Mbour",
+    "name:fa": "ام بور",
+    "name:fi": "Mbour",
+    "name:fr": "Mbour",
+    "name:ha": "Mbour",
+    "name:ja": "ンブール",
+    "name:ko": "음부르",
+    "name:lt": "Mburas",
+    "name:nb": "M’Bour",
+    "name:pl": "Mbour",
+    "name:ru": "Мбур",
+    "name:sn": "M'Bour",
+    "name:sw": "Mbour",
+    "name:tr": "M'Bour",
+    "name:uk": "Мбур",
+    "name:wo": "Mbuur",
+    "name:zh": "姆布爾",
+    "place": "city",
+    "postal_code": "23000",
+    "source": "wikipedia.org",
+    "wikidata": "Q1019431",
+    "wikipedia": "en:M'Bour"
+  }
+},
+{
+  "type": "node",
+  "id": 288544251,
+  "lat": 16.4662940,
+  "lon": -15.6884490,
+  "tags": {
+    "admin_level": "8",
+    "name": "Richard-Toll",
+    "name:ar": "ريتشارد تول",
+    "place": "city",
+    "population": "73000",
+    "postal_code": "32600",
+    "source": "ARD_STL;CSE",
+    "wikidata": "Q1153061",
+    "wikipedia": "fr:Richard-Toll"
+  }
+},
+{
+  "type": "node",
+  "id": 292131432,
+  "lat": 15.9186610,
+  "lon": -16.2689500,
+  "tags": {
+    "alt_name": "M'Pal",
+    "capital": "8",
+    "name": "Mpal",
+    "place": "town",
+    "source": "ARD_STL;CSE",
+    "wikidata": "Q933396",
+    "wikipedia": "fr:Mpal"
+  }
+},
+{
+  "type": "node",
+  "id": 292133208,
+  "lat": 15.7200944,
+  "lon": -16.4620423,
+  "tags": {
+    "alt_name": "Léona Ndiaye",
+    "capital": "8",
+    "name": "Léona",
+    "place": "town",
+    "wikidata": "Q16542092",
+    "wikipedia": "fr:Communauté rurale de Léona"
+  }
+},
+{
+  "type": "node",
+  "id": 292135098,
+  "lat": 15.3954248,
+  "lon": -15.1153121,
+  "tags": {
+    "ele": "2",
+    "name": "Linguère",
+    "place": "town",
+    "population": "15000",
+    "wikidata": "Q3233968",
+    "wikipedia": "fr:Linguère (Sénégal)"
+  }
+},
+{
+  "type": "node",
+  "id": 292939503,
+  "lat": 14.6954800,
+  "lon": -16.4492620,
+  "tags": {
+    "capital": "5",
+    "name": "Bambey",
+    "place": "town",
+    "population": "21250",
+    "wikidata": "Q2881786",
+    "wikipedia": "fr:Bambey"
+  }
+},
+{
+  "type": "node",
+  "id": 292944781,
+  "lat": 14.4912430,
+  "lon": -16.0641640,
+  "tags": {
+    "is_in": "Fatick",
+    "name": "Gossas",
+    "place": "town",
+    "postal_code": "24010",
+    "wikidata": "Q3111445",
+    "wikipedia": "fr:Gossas"
+  }
+},
+{
+  "type": "node",
+  "id": 292948744,
+  "lat": 14.2721790,
+  "lon": -15.9455730,
+  "tags": {
+    "ele": "11",
+    "name": "Guinguinéo",
+    "place": "town",
+    "population": "16000",
+    "wikidata": "Q3100518",
+    "wikipedia": "fr:Guinguinéo"
+  }
+},
+{
+  "type": "node",
+  "id": 292953346,
+  "lat": 14.1019700,
+  "lon": -15.5484330,
+  "tags": {
+    "admin_level": "4",
+    "capital": "4",
+    "is_in:country": "Sénégal",
+    "is_in:region": "Kaffrine",
+    "name": "Kaffrine",
+    "place": "city",
+    "wikidata": "Q2623649",
+    "wikipedia": "fr:Kaffrine"
+  }
+},
+{
+  "type": "node",
+  "id": 293437170,
+  "lat": 14.7971224,
+  "lon": -15.9066608,
+  "tags": {
+    "is_in": "Diourbel",
+    "name": "Mbacké",
+    "place": "town",
+    "source": "yahoo",
+    "wikidata": "Q15834628",
+    "wikipedia": "fr:Mbacké"
+  }
+},
+{
+  "type": "node",
+  "id": 293437934,
+  "lat": 14.8645590,
+  "lon": -15.8760470,
+  "tags": {
+    "name": "Touba",
+    "name:ar": "طوبى",
+    "name:he": "טובא",
+    "name:ko": "투바",
+    "name:ru": "Туба",
+    "name:zh": "图巴",
+    "place": "city",
+    "wikidata": "Q657072",
+    "wikipedia": "fr:Touba (Sénégal)"
+  }
+},
+{
+  "type": "node",
+  "id": 293442656,
+  "lat": 15.0407238,
+  "lon": -16.0481770,
+  "tags": {
+    "is_in": "Louga",
+    "name": "Darou Mousty",
+    "place": "town",
+    "source": "Microsoft Bing satellite imagery 2012",
+    "wikidata": "Q3016443",
+    "wikipedia": "fr:Darou Mousty"
+  }
+},
+{
+  "type": "node",
+  "id": 293467839,
+  "lat": 12.7099045,
+  "lon": -15.5573380,
+  "tags": {
+    "admin_level": "4",
+    "capital": "4",
+    "ele": "33",
+    "is_in:region": "Sédhiou",
+    "name": "Sédhiou",
+    "name:en": "Sédhiou",
+    "name:fr": "Sédhiou",
+    "name:ru": "Седиу",
+    "place": "town",
+    "population": "20141",
+    "wikidata": "Q671704",
+    "wikipedia": "fr:Sédhiou"
+  }
+},
+{
+  "type": "node",
+  "id": 293473292,
+  "lat": 12.6555664,
+  "lon": -15.4278601,
+  "tags": {
+    "admin_level": "7",
+    "alt_name": "Tanaf, Tanafe",
+    "capital": "7",
+    "is_in": "Sédhiou,Kolda,Senegal",
+    "name": "Tanaff",
+    "place": "town",
+    "population": "2829",
+    "wikidata": "Q3514921",
+    "wikipedia": "fr:Tanaff"
+  }
+},
+{
+  "type": "node",
+  "id": 293773405,
+  "lat": 13.8784520,
+  "lon": -16.3725330,
+  "tags": {
+    "alt_name": "Sokhone",
+    "ele": "20",
+    "is_in:region": "Fatick",
+    "name": "Sokone",
+    "place": "town",
+    "population": "14500",
+    "postal_code": "24016",
+    "wikidata": "Q3489051",
+    "wikipedia": "fr:Sokone"
+  }
+},
+{
+  "type": "node",
+  "id": 293773780,
+  "lat": 13.6063206,
+  "lon": -16.4235165,
+  "tags": {
+    "is_in": "Fatick",
+    "name": "Karang Poste",
+    "place": "town",
+    "postal_code": "24020",
+    "source": "yahoo",
+    "wikidata": "Q3192944",
+    "wikipedia": "fr:Karang Poste"
+  }
+},
+{
+  "type": "node",
+  "id": 293775990,
+  "lat": 13.0482815,
+  "lon": -16.5987540,
+  "tags": {
+    "GDN:dsg_code": "PPL",
+    "GNS:dsg_string": "populated place",
+    "GNS:id": "-2267514",
+    "alt_name": "Jululu",
+    "capital": "7",
+    "is_in": "Ziguinchor",
+    "is_in:country": "Senegal",
+    "name": "Diouloulou",
+    "place": "town",
+    "source": "GNS",
+    "wikidata": "Q3028823",
+    "wikipedia": "fr:Diouloulou"
+  }
+},
+{
+  "type": "node",
+  "id": 293840753,
+  "lat": 14.8255040,
+  "lon": -17.0996587,
+  "tags": {
+    "capital": "Thiès",
+    "is_in:country": "Senegal",
+    "is_in:country_code": "SN",
+    "name": "Thiès",
+    "name:ru": "Тиес",
+    "place": "city",
+    "source": "wikipedia.com"
+  }
+},
+{
+  "type": "node",
+  "id": 295844702,
+  "lat": 14.9049666,
+  "lon": -12.4568066,
+  "tags": {
+    "capital": "5",
+    "name": "Bakel",
+    "place": "city",
+    "wikidata": "Q804289",
+    "wikipedia": "fr:Bakel (Sénégal)"
+  }
+},
+{
+  "type": "node",
+  "id": 300514646,
+  "lat": 13.9181391,
+  "lon": -15.9281454,
+  "tags": {
+    "alt_name:fr": "N'Dofane;N'Dofan;Ndofane;Ndofanne",
+    "name": "N'Doffane",
+    "place": "town",
+    "wikidata": "Q3337496",
+    "wikipedia": "fr:Ndofane"
+  }
+},
+{
+  "type": "node",
+  "id": 310479710,
+  "lat": 12.9275550,
+  "lon": -16.7364050,
+  "tags": {
+    "GNS:dsg_code": "PPL",
+    "GNS:dsg_string": "populated place",
+    "GNS:id": "-2268852",
+    "capital": "8",
+    "is_in": "Ziguinchor",
+    "is_in:country": "Senegal",
+    "name": "Kafountine",
+    "place": "town",
+    "source": "GNS",
+    "wikidata": "Q1468633",
+    "wikipedia": "fr:Kafountine"
+  }
+},
+{
+  "type": "node",
+  "id": 313410211,
+  "lat": 16.5165080,
+  "lon": -15.5068400,
+  "tags": {
+    "admin_level": "8",
+    "capital": "8",
+    "ele": "12",
+    "name": "Dagana",
+    "name:ar": "داغانا",
+    "place": "town",
+    "population": "20916",
+    "postal_code": "32800",
+    "source": "ARD_STL;CSE",
+    "wikidata": "Q608073",
+    "wikipedia": "fr:Dagana (Sénégal)"
+  }
+},
+{
+  "type": "node",
+  "id": 330473443,
+  "lat": 16.6527050,
+  "lon": -14.9586690,
+  "tags": {
+    "admin_level": "6",
+    "capital": "6",
+    "name": "Podor",
+    "name:ar": "بدر",
+    "place": "town",
+    "source": "ARD_STL;CSE",
+    "wikidata": "Q1019429"
+  }
+},
+{
+  "type": "node",
+  "id": 351411243,
+  "lat": 15.0119194,
+  "lon": -16.7361668,
+  "tags": {
+    "alt_name": "Pir Goureye, Pire Goureye",
+    "capital": "8",
+    "is_in": "Thiès",
+    "name": "Pire Goureye",
+    "place": "town",
+    "population": "5790",
+    "source": "Microsoft Bing orbital imagery",
+    "wikidata": "Q16542519",
+    "wikipedia": "fr:Communauté rurale de Pire Goureye"
+  }
+},
+{
+  "type": "node",
+  "id": 351488962,
+  "lat": 15.6064780,
+  "lon": -13.3211029,
+  "tags": {
+    "ele": "25",
+    "name": "Ourossogui",
+    "name:ar": "أوروسغي",
+    "name:en": "Ouro Sogui",
+    "name:fr": "Ourossogui",
+    "place": "town",
+    "population": "15614",
+    "wikidata": "Q2472697",
+    "wikipedia": "fr:Ourossogui"
+  }
+},
+{
+  "type": "node",
+  "id": 351514079,
+  "lat": 14.4566550,
+  "lon": -12.2143960,
+  "tags": {
+    "is_in": "Senegal",
+    "name": "Kidira",
+    "place": "town",
+    "source": "Microsoft Bing satellite imagery 2012",
+    "wikidata": "Q3196396",
+    "wikipedia": "fr:Kidira"
+  }
+},
+{
+  "type": "node",
+  "id": 351518334,
+  "lat": 14.1814908,
+  "lon": -12.7151588,
+  "tags": {
+    "alt_name": "Goudiry",
+    "name": "Goudiry",
+    "place": "town",
+    "wikidata": "Q3111576",
+    "wikipedia": "fr:Goudiry"
+  }
+},
+{
+  "type": "node",
+  "id": 351528378,
+  "lat": 14.0196998,
+  "lon": -13.1659344,
+  "tags": {
+    "is_in": "Senegal",
+    "name": "Bala",
+    "place": "town",
+    "wikidata": "Q2880396",
+    "wikipedia": "fr:Bala (Sénégal)"
+  }
+},
+{
+  "type": "node",
+  "id": 351530227,
+  "lat": 13.8920606,
+  "lon": -13.4555344,
+  "tags": {
+    "alt_name": ":fr=Kotiari",
+    "name": "Kothiary",
+    "name:en": "Kothiary",
+    "place": "town",
+    "wikidata": "Q3199165",
+    "wikipedia": "fr:Kothiary"
+  }
+},
+{
+  "type": "node",
+  "id": 351540931,
+  "lat": 13.1388856,
+  "lon": -13.7601374,
+  "tags": {
+    "alt_name:fr": "Madina Gounass",
+    "name": "Médina Gounass",
+    "name:ar": "المدينة كوناس",
+    "place": "city",
+    "wikidata": "Q3276078",
+    "wikipedia": "fr:Madina Gounass"
+  }
+},
+{
+  "type": "node",
+  "id": 351551931,
+  "lat": 13.1472350,
+  "lon": -14.1075830,
+  "tags": {
+    "capital": "5",
+    "ele": "48",
+    "name": "Vélingara",
+    "place": "town",
+    "population": "23775",
+    "wikidata": "Q1014390",
+    "wikipedia": "fr:Vélingara"
+  }
+},
+{
+  "type": "node",
+  "id": 351553993,
+  "lat": 12.9279675,
+  "lon": -14.0778102,
+  "tags": {
+    "alt_name": "Kounkane",
+    "name": "Kounkané",
+    "place": "town",
+    "wikidata": "Q3199308",
+    "wikipedia": "fr:Kounkané"
+  }
+},
+{
+  "type": "node",
+  "id": 351555303,
+  "lat": 12.8773274,
+  "lon": -14.4775972,
+  "tags": {
+    "ele": "45",
+    "name": "Dabo",
+    "place": "town",
+    "population": "1952",
+    "wikidata": "Q3011589",
+    "wikipedia": "fr:Dabo (Sénégal)"
+  }
+},
+{
+  "type": "node",
+  "id": 351556070,
+  "lat": 12.8620358,
+  "lon": -14.5513395,
+  "tags": {
+    "created_by": "Potlatch 0.10f",
+    "name": "Tiara",
+    "place": "town"
+  }
+},
+{
+  "type": "node",
+  "id": 351568022,
+  "lat": 12.6296880,
+  "lon": -16.0166550,
+  "tags": {
+    "admin_level": "8",
+    "capital": "8",
+    "name": "Adéane",
+    "place": "town",
+    "wikidata": "Q2825448",
+    "wikipedia": "fr:Adéane"
+  }
+},
+{
+  "type": "node",
+  "id": 351609994,
+  "lat": 12.8342792,
+  "lon": -15.9785154,
+  "tags": {
+    "name": "Marsassoum",
+    "place": "town",
+    "wikidata": "Q3294983",
+    "wikipedia": "fr:Marsassoum"
+  }
+},
+{
+  "type": "node",
+  "id": 662915731,
+  "lat": 14.7822567,
+  "lon": -17.3111990,
+  "tags": {
+    "name": "Keur Massar",
+    "place": "town",
+    "population": "337611",
+    "wikidata": "Q3195628",
+    "wikipedia": "fr:Keur Massar"
+  }
+},
+{
+  "type": "node",
+  "id": 671824694,
+  "lat": 14.7914610,
+  "lon": -16.9256050,
+  "tags": {
+    "admin_level": "4",
+    "capital": "4",
+    "name": "Thiès",
+    "name:ar": "تييس",
+    "name:fr": "Thiès",
+    "name:ko": "티에스",
+    "name:lt": "Tiesas",
+    "name:ru": "Тиес",
+    "name:zh": "捷斯",
+    "place": "city",
+    "population": "320000",
+    "wikidata": "Q600693",
+    "wikipedia": "fr:Thiès"
+  }
+},
+{
+  "type": "node",
+  "id": 1158142391,
+  "lat": 14.7771207,
+  "lon": -17.3900710,
+  "tags": {
+    "alt_name:ar": "غيدياوايى",
+    "capital": "6",
+    "is_in:department": "Guediawaye",
+    "is_in:state": "Dakar",
+    "name": "Guédiawaye",
+    "name:ar": "غيديوية",
+    "name:en": "Guédiawaye",
+    "name:fr": "Guédiawaye",
+    "place": "city",
+    "population": "286989",
+    "wikidata": "Q1557691",
+    "wikipedia": "fr:Guédiawaye"
+  }
+},
+{
+  "type": "node",
+  "id": 1250211868,
+  "lat": 14.6938290,
+  "lon": -17.2297410,
+  "tags": {
+    "name": "Bargny",
+    "place": "town",
+    "wikidata": "Q2884475",
+    "wikipedia": "fr:Bargny (Sénégal)"
+  }
+},
+{
+  "type": "node",
+  "id": 1510304643,
+  "lat": 15.9268240,
+  "lon": -15.9687140,
+  "tags": {
+    "alt_name": "Keur Momar Sar, Kermomarsar",
+    "capital": "7",
+    "ele": "8",
+    "name": "Keur Momar Sarr",
+    "place": "town",
+    "population": "1774",
+    "wikidata": "Q3195633",
+    "wikipedia": "fr:Keur Momar Sarr"
+  }
+},
+{
+  "type": "node",
+  "id": 1672030799,
+  "lat": 14.4635161,
+  "lon": -17.0566886,
+  "tags": {
+    "is_in": "Region de Thies",
+    "name": "Ngaparou",
+    "place": "town",
+    "postal_code": "23000",
+    "wikidata": "Q3339278",
+    "wikipedia": "fr:Ngaparou"
+  }
+},
+{
+  "type": "node",
+  "id": 1833426958,
+  "lat": 15.4172567,
+  "lon": -16.0728296,
+  "tags": {
+    "name": "Ndiagne",
+    "place": "town",
+    "wikidata": "Q16666234",
+    "wikipedia": "fr:Ndiagne (Louga)"
+  }
+},
+{
+  "type": "node",
+  "id": 1833426965,
+  "lat": 15.2823010,
+  "lon": -16.1722971,
+  "tags": {
+    "capital": "7",
+    "name": "Sagatta Gueth",
+    "place": "town",
+    "wikidata": "Q3461361"
+  }
+},
+{
+  "type": "node",
+  "id": 1876298960,
+  "lat": 12.8342490,
+  "lon": -11.7549969,
+  "tags": {
+    "alt_name": "Seraya",
+    "name": "Saraya",
+    "place": "town",
+    "wikidata": "Q3473501",
+    "wikipedia": "fr:Saraya"
+  }
+},
+{
+  "type": "node",
+  "id": 1884337639,
+  "lat": 12.7264396,
+  "lon": -16.4609962,
+  "tags": {
+    "GNS:dsg_code": "PPL",
+    "GNS:dsg_string": "populated place",
+    "GNS:id": "-2275013",
+    "is_in:country": "Senegal",
+    "name": "Tendouk",
+    "place": "town",
+    "source": "GNS"
+  }
+},
+{
+  "type": "node",
+  "id": 1886938957,
+  "lat": 14.9417317,
+  "lon": -16.4900200,
+  "tags": {
+    "name": "Baba Garage",
+    "place": "town",
+    "source": "Microsoft Bing satellite imagery 2012",
+    "wikidata": "Q15152435"
+  }
+},
+{
+  "type": "node",
+  "id": 1886939104,
+  "lat": 14.9932763,
+  "lon": -16.3377844,
+  "tags": {
+    "name": "Keur Ngana",
+    "place": "town",
+    "source": "Microsoft Bing orbital imagery"
+  }
+},
+{
+  "type": "node",
+  "id": 1887598431,
+  "lat": 14.6934087,
+  "lon": -16.5350291,
+  "tags": {
+    "name": "Gat",
+    "place": "town"
+  }
+},
+{
+  "type": "node",
+  "id": 1887598515,
+  "lat": 14.7233612,
+  "lon": -16.5681270,
+  "tags": {
+    "capital": "8",
+    "name": "Ndangalma",
+    "place": "town",
+    "population": "22350"
+  }
+},
+{
+  "type": "node",
+  "id": 1888499156,
+  "lat": 14.3439800,
+  "lon": -16.9294270,
+  "tags": {
+    "name": "Nianing",
+    "place": "town",
+    "postal_code": "23000",
+    "wikidata": "Q3339487"
+  }
+},
+{
+  "type": "node",
+  "id": 1908446756,
+  "lat": 14.5381084,
+  "lon": -15.7587235,
+  "tags": {
+    "name": "Mbar",
+    "place": "town",
+    "postal_code": "24010"
+  }
+},
+{
+  "type": "node",
+  "id": 1917652469,
+  "lat": 12.8011330,
+  "lon": -16.2289700,
+  "tags": {
+    "name": "Bignona",
+    "name:ar": "بينيون",
+    "place": "town",
+    "wikidata": "Q286563",
+    "wikipedia": "fr:Bignona"
+  }
+},
+{
+  "type": "node",
+  "id": 1967476977,
+  "lat": 15.4714204,
+  "lon": -15.1945684,
+  "tags": {
+    "name": "Doundodji",
+    "place": "town"
+  }
+},
+{
+  "type": "node",
+  "id": 1967597774,
+  "lat": 13.9804180,
+  "lon": -14.5611250,
+  "tags": {
+    "name": "Koumpentoum",
+    "place": "town",
+    "wikidata": "Q3199296",
+    "wikipedia": "fr:Koumpentoum"
+  }
+},
+{
+  "type": "node",
+  "id": 1975824079,
+  "lat": 14.6429791,
+  "lon": -15.7080672,
+  "tags": {
+    "name": "Colobane",
+    "place": "town",
+    "postal_code": "24010",
+    "source": "Microsoft Bing satellite imagery 2012",
+    "wikidata": "Q2984082",
+    "wikipedia": "fr:Colobane Signy"
+  }
+},
+{
+  "type": "node",
+  "id": 1975825238,
+  "lat": 14.7881711,
+  "lon": -15.6504752,
+  "tags": {
+    "name": "Taïf",
+    "place": "town",
+    "wikidata": "Q16542674",
+    "wikipedia": "fr:Communauté rurale de Taïf"
+  }
+},
+{
+  "type": "node",
+  "id": 1975855380,
+  "lat": 14.8945974,
+  "lon": -16.2042371,
+  "tags": {
+    "admin_centre": "7",
+    "capital": "7",
+    "name": "Ndindy",
+    "place": "town",
+    "source": "Microsoft Bing satellite imagery 2012"
+  }
+},
+{
+  "type": "node",
+  "id": 1977199647,
+  "lat": 15.2077465,
+  "lon": -15.8986267,
+  "tags": {
+    "name": "Sam Yabal",
+    "place": "town",
+    "wikidata": "Q16542576"
+  }
+},
+{
+  "type": "node",
+  "id": 1980156217,
+  "lat": 15.1115318,
+  "lon": -16.4174828,
+  "tags": {
+    "name": "Pékesse",
+    "place": "town",
+    "source": "Microsoft Bing orbital imagery",
+    "source:name": "U.S. Army Map Service, West Africa Series G504 ND28-2 - http://www.lib.utexas.edu/maps/ams/west_africa/txu-oclc-6595921-nd28-2.jpg rectified at http://labs.metacarta.com/rectifier/rectify/7571",
+    "wikidata": "Q3374420"
+  }
+},
+{
+  "type": "node",
+  "id": 1980161826,
+  "lat": 15.8321435,
+  "lon": -16.2214953,
+  "tags": {
+    "alt_name": "Sakkal",
+    "capital": "7",
+    "name": "Sakal",
+    "place": "town",
+    "wikidata": "Q3469339",
+    "wikipedia": "fr:Sakal"
+  }
+},
+{
+  "type": "node",
+  "id": 1980163068,
+  "lat": 15.9624397,
+  "lon": -16.4468791,
+  "tags": {
+    "name": "Gandon",
+    "place": "town",
+    "source": "ARD_STL;CSE"
+  }
+},
+{
+  "type": "node",
+  "id": 1986710063,
+  "lat": 15.3478430,
+  "lon": -13.0177910,
+  "tags": {
+    "alt_name": "Hamady Hounaré, Amadi Ounaré",
+    "ele": "28",
+    "name": "Hamady Ounaré",
+    "place": "town",
+    "population": "9272",
+    "wikidata": "Q3126323",
+    "wikipedia": "fr:Hamady Ounaré"
+  }
+},
+{
+  "type": "node",
+  "id": 1986710064,
+  "lat": 15.3677757,
+  "lon": -13.1348151,
+  "tags": {
+    "alt_name": "Sinthiou Bamambé",
+    "ele": "45",
+    "name": "Sinthiou Bamambé-Banadji",
+    "place": "town",
+    "wikidata": "Q3485061",
+    "wikipedia": "fr:Sinthiou Bamambé-Banadji"
+  }
+},
+{
+  "type": "node",
+  "id": 1986710103,
+  "lat": 15.4910260,
+  "lon": -13.1756847,
+  "tags": {
+    "admin_level": "6",
+    "capital": "6",
+    "ele": "19",
+    "name": "Kanel",
+    "place": "town",
+    "population": "15000",
+    "wikidata": "Q3192625",
+    "wikipedia": "fr:Kanel"
+  }
+},
+{
+  "type": "node",
+  "id": 1987817535,
+  "lat": 15.9397485,
+  "lon": -13.3500113,
+  "tags": {
+    "name": "Nguidjilone",
+    "place": "town",
+    "population": "6568",
+    "source": "Microsoft Bing satellite imagery 2012",
+    "wikidata": "Q16509748",
+    "wikipedia": "fr:Nguidjilone"
+  }
+},
+{
+  "type": "node",
+  "id": 1990545734,
+  "lat": 15.9660243,
+  "lon": -13.5940100,
+  "tags": {
+    "capital": "7",
+    "name": "Thilogne",
+    "place": "town",
+    "wikidata": "Q3524626",
+    "wikipedia": "fr:Thilogne"
+  }
+},
+{
+  "type": "node",
+  "id": 1990546458,
+  "lat": 16.1067359,
+  "lon": -13.9473454,
+  "tags": {
+    "admin_level": "8",
+    "capital": "8",
+    "name": "Pété",
+    "place": "town",
+    "source": "ARD_STL;CSE",
+    "wikidata": "Q3412097",
+    "wikipedia": "fr:Pété"
+  }
+},
+{
+  "type": "node",
+  "id": 1990911426,
+  "lat": 16.5186370,
+  "lon": -14.6947280,
+  "tags": {
+    "admin_level": "7",
+    "capital": "7",
+    "name": "Gamadji Saré",
+    "place": "town",
+    "source": "ARD_STL;CSE",
+    "wikidata": "Q3094909",
+    "wikipedia": "fr:Gamadji Saré"
+  }
+},
+{
+  "type": "node",
+  "id": 1994584630,
+  "lat": 16.5798552,
+  "lon": -15.4498492,
+  "tags": {
+    "admin_level": "8",
+    "alt_name": "Gaaya",
+    "capital": "8",
+    "name": "Gaé",
+    "place": "town",
+    "source": "ARD_STL;CSE",
+    "wikidata": "Q3099818",
+    "wikipedia": "fr:Gaé"
+  }
+},
+{
+  "type": "node",
+  "id": 2001329293,
+  "lat": 14.5122912,
+  "lon": -17.0046782,
+  "tags": {
+    "alt_name": "Nguekhokhe",
+    "name": "Nguékhokh",
+    "place": "town",
+    "postal_code": "23000",
+    "wikidata": "Q3339368",
+    "wikipedia": "fr:Nguékhokh"
+  }
+},
+{
+  "type": "node",
+  "id": 2019941091,
+  "lat": 12.7820800,
+  "lon": -16.5059230,
+  "tags": {
+    "GNS:dsg_code": "PPL",
+    "GNS:dsg_string": "populated place",
+    "GNS:id": "-2275424",
+    "alt_name": "Thionck Essyl",
+    "capital": "7",
+    "ele": "16",
+    "is_in:country": "Senegal",
+    "name": "Tionk Essil",
+    "place": "town",
+    "population": "8507",
+    "source": "GNS",
+    "wikidata": "Q3524672",
+    "wikipedia": "fr:Thionck Essyl"
+  }
+},
+{
+  "type": "node",
+  "id": 2061951438,
+  "lat": 12.4889623,
+  "lon": -16.5432771,
+  "tags": {
+    "GNS:dsg_code": "PPL",
+    "GNS:dsg_string": "populated place",
+    "GNS:id": "-2272956",
+    "capital": "5",
+    "is_in:country": "Senegal",
+    "name": "Oussouye",
+    "place": "town",
+    "source": "GNS",
+    "wikidata": "Q768591",
+    "wikipedia": "fr:Oussouye"
+  }
+},
+{
+  "type": "node",
+  "id": 2061951507,
+  "lat": 12.5591524,
+  "lon": -16.5804743,
+  "tags": {
+    "GNS:dsg_code": "PPL",
+    "GNS:dsg_string": "populated place",
+    "GNS:id": "-2272956",
+    "capital": "6",
+    "is_in:country": "Senegal",
+    "name": "Mlomp",
+    "place": "town",
+    "source": "GNS",
+    "wikidata": "Q3317455"
+  }
+},
+{
+  "type": "node",
+  "id": 2115560938,
+  "lat": 13.4692026,
+  "lon": -13.7135264,
+  "tags": {
+    "name": "Gouloumbou",
+    "place": "town"
+  }
+},
+{
+  "type": "node",
+  "id": 2142497603,
+  "lat": 13.6002072,
+  "lon": -15.5804018,
+  "tags": {
+    "capital": "7",
+    "name": "Medina Sabakh",
+    "place": "town",
+    "wikidata": "Q3304026",
+    "wikipedia": "fr:Medina Sabakh"
+  }
+},
+{
+  "type": "node",
+  "id": 2142498030,
+  "lat": 14.5425860,
+  "lon": -16.6139890,
+  "tags": {
+    "capital": "7",
+    "ele": "8",
+    "name": "Fissel",
+    "place": "town",
+    "population": "3000",
+    "postal_code": "23200",
+    "wikidata": "Q3073043",
+    "wikipedia": "fr:Fissel"
+  }
+},
+{
+  "type": "node",
+  "id": 2142498089,
+  "lat": 14.8170488,
+  "lon": -16.6616785,
+  "tags": {
+    "capital": "8",
+    "name": "Touba Toul",
+    "place": "town",
+    "wikidata": "Q16542747",
+    "wikipedia": "fr:Communauté rurale de Touba Toul"
+  }
+},
+{
+  "type": "node",
+  "id": 2148386906,
+  "lat": 13.8205688,
+  "lon": -13.9203473,
+  "tags": {
+    "name": "Sinthiou Malème",
+    "place": "town",
+    "source": "Local Knowledge"
+  }
+},
+{
+  "type": "node",
+  "id": 2149551616,
+  "lat": 13.9390822,
+  "lon": -14.2969296,
+  "tags": {
+    "name": "Malem Niani",
+    "place": "town",
+    "source": "Local Knowledge",
+    "wikidata": "Q3281851",
+    "wikipedia": "fr:Malem Niani"
+  }
+},
+{
+  "type": "node",
+  "id": 2153543313,
+  "lat": 15.2807001,
+  "lon": -16.5251608,
+  "tags": {
+    "capital": "7",
+    "loc_name": "Ndande",
+    "name": "Ndande",
+    "place": "town",
+    "wikidata": "Q3337444"
+  }
+},
+{
+  "type": "node",
+  "id": 2158260818,
+  "lat": 12.7704623,
+  "lon": -12.2374883,
+  "tags": {
+    "name": "Batakokouta",
+    "place": "town"
+  }
+},
+{
+  "type": "node",
+  "id": 2197082623,
+  "lat": 14.1282088,
+  "lon": -15.7469433,
+  "tags": {
+    "name": "Birkelane",
+    "place": "town",
+    "wikidata": "Q2904500",
+    "wikipedia": "fr:Birkelane"
+  }
+},
+{
+  "type": "node",
+  "id": 2249141400,
+  "lat": 13.7838610,
+  "lon": -16.4748430,
+  "tags": {
+    "alt_name": "Tambakouta",
+    "capital": "7",
+    "ele": "29",
+    "name": "Toubacouta",
+    "place": "town",
+    "population": "3000",
+    "postal_code": "24018",
+    "wikidata": "Q3532781",
+    "wikipedia": "fr:Toubacouta (Foundiougne)"
+  }
+},
+{
+  "type": "node",
+  "id": 2251183179,
+  "lat": 13.0408601,
+  "lon": -15.6960536,
+  "tags": {
+    "capital": "5",
+    "name": "Bounkiling",
+    "place": "town",
+    "wikidata": "Q2922201",
+    "wikipedia": "fr:Bounkiling"
+  }
+},
+{
+  "type": "node",
+  "id": 2251183215,
+  "lat": 13.0578897,
+  "lon": -15.6430308,
+  "tags": {
+    "name": "Madina Wandifa",
+    "place": "town",
+    "wikidata": "Q3276080",
+    "wikipedia": "fr:Madina Wandifa"
+  }
+},
+{
+  "type": "node",
+  "id": 2251183327,
+  "lat": 13.8658560,
+  "lon": -14.0797425,
+  "tags": {
+    "name": "Koussanar",
+    "place": "town",
+    "source": "Local Knowledge",
+    "wikidata": "Q3199345"
+  }
+},
+{
+  "type": "node",
+  "id": 2251183429,
+  "lat": 13.9795780,
+  "lon": -14.8035380,
+  "tags": {
+    "name": "Koungheul",
+    "name:ar": "كنكهيل",
+    "place": "town",
+    "wikidata": "Q3100527",
+    "wikipedia": "fr:Koungheul"
+  }
+},
+{
+  "type": "node",
+  "id": 2251183510,
+  "lat": 14.0877914,
+  "lon": -15.2919120,
+  "tags": {
+    "alt_name": "Malem Hoddar;Malem Hodar",
+    "name": "Malem-Hodar",
+    "place": "town",
+    "wikidata": "Q3281850",
+    "wikipedia": "fr:Malem-Hodar"
+  }
+},
+{
+  "type": "node",
+  "id": 2251183578,
+  "lat": 14.4357501,
+  "lon": -16.7929032,
+  "tags": {
+    "name": "Sandiara",
+    "place": "town",
+    "postal_code": "23200",
+    "wikidata": "Q16542582"
+  }
+},
+{
+  "type": "node",
+  "id": 2261315206,
+  "lat": 15.9242720,
+  "lon": -16.3975960,
+  "tags": {
+    "capital": "7",
+    "ele": "9",
+    "name": "Rao",
+    "place": "town",
+    "population": "1146",
+    "wikidata": "Q3419055",
+    "wikipedia": "fr:Rao"
+  }
+},
+{
+  "type": "node",
+  "id": 2280322918,
+  "lat": 13.1234236,
+  "lon": -13.6764922,
+  "tags": {
+    "name": "Abissamaoune",
+    "place": "town"
+  }
+},
+{
+  "type": "node",
+  "id": 2281987760,
+  "lat": 12.5634929,
+  "lon": -16.2724609,
+  "tags": {
+    "admin_level": "4",
+    "alt_name:ar": "زيغينشور;زيجوينكور",
+    "capital": "4",
+    "name": "Ziguinchor",
+    "name:ar": "زيغنشور",
+    "name:bg": "Зигиншор",
+    "name:el": "Ζιγκινσόρ",
+    "name:en": "Ziguinchor",
+    "name:eo": "Ziginĉor",
+    "name:fa": "زیگینچور",
+    "name:fr": "Ziguinchor",
+    "name:he": "זיגינשור",
+    "name:hy": "Զիգինշոր",
+    "name:ja": "ジガンショール",
+    "name:ko": "지갱쇼르",
+    "name:lt": "Ziginšoras",
+    "name:nl": "Ziguinchor",
+    "name:pa": "ਜ਼ਿਗਿਨਕੋਰ",
+    "name:ru": "Зигиншор",
+    "name:uk": "Зігіншор",
+    "name:ur": "زیگینچور",
+    "name:zh": "济金绍尔",
+    "place": "city",
+    "population": "230000",
+    "wikidata": "Q202776",
+    "wikipedia": "fr:Ziguinchor"
+  }
+},
+{
+  "type": "node",
+  "id": 2288874656,
+  "lat": 12.5461563,
+  "lon": -15.8075994,
+  "tags": {
+    "GNS:dsg_code": "PPL",
+    "GNS:dsg_string": "populated place",
+    "GNS:id": "-2267574",
+    "admin_level": "7",
+    "capital": "7",
+    "is_in:country": "Senegal",
+    "name": "Djibanar",
+    "place": "town",
+    "source": "GNS",
+    "wikidata": "Q3032914",
+    "wikipedia": "fr:Djibanar"
+  }
+},
+{
+  "type": "node",
+  "id": 2288874677,
+  "lat": 12.5729357,
+  "lon": -15.8763382,
+  "tags": {
+    "GNS:dsg_code": "PPL",
+    "GNS:dsg_string": "populated place",
+    "GNS:id": "-2268383",
+    "admin_level": "5",
+    "capital": "5",
+    "name": "Goudomp",
+    "place": "town",
+    "population": "12012",
+    "source": "GNS",
+    "wikidata": "Q3111582",
+    "wikipedia": "fr:Goudomp"
+  }
+},
+{
+  "type": "node",
+  "id": 2288874708,
+  "lat": 12.4969017,
+  "lon": -15.6298704,
+  "tags": {
+    "GNS:dsg_code": "PPL",
+    "GNS:dsg_string": "populated place",
+    "GNS:id": "-2273536",
+    "alt_name": "Samin",
+    "is_in:country": "Senegal",
+    "name": "Samine",
+    "place": "town",
+    "source": "GNS",
+    "wikidata": "Q3470813",
+    "wikipedia": "fr:Samine"
+  }
+},
+{
+  "type": "node",
+  "id": 2288874840,
+  "lat": 12.6259842,
+  "lon": -15.5184311,
+  "tags": {
+    "GNS:dsg_code": "PPL",
+    "GNS:dsg_string": "populated place",
+    "GNS:id": "-2274307",
+    "is_in": "Sédhiou,Senegal",
+    "is_in:country": "Senegal",
+    "name": "Simbandi Brassou",
+    "place": "town",
+    "source": "GNS",
+    "wikidata": "Q3484098",
+    "wikipedia": "fr:Simbandi Brassou"
+  }
+},
+{
+  "type": "node",
+  "id": 2288874860,
+  "lat": 12.5698478,
+  "lon": -15.6806896,
+  "tags": {
+    "GNS:dsg_code": "PPL",
+    "GNS:dsg_string": "populated place",
+    "GNS:id": "-2267234",
+    "is_in:country": "Senegal",
+    "name": "Diattacounda",
+    "place": "town",
+    "population": "3112",
+    "source": "GNS",
+    "wikidata": "Q3026434",
+    "wikipedia": "fr:Diattacounda"
+  }
+},
+{
+  "type": "node",
+  "id": 2322110938,
+  "lat": 14.1274221,
+  "lon": -13.9682377,
+  "tags": {
+    "name": "Dawady",
+    "place": "town"
+  }
+},
+{
+  "type": "node",
+  "id": 2364382631,
+  "lat": 16.4010902,
+  "lon": -14.3223659,
+  "tags": {
+    "admin_level": "8",
+    "name": "Aéré Lao",
+    "place": "town",
+    "source": "ARD_STL;CSE",
+    "wikidata": "Q2876180",
+    "wikipedia": "fr:Aéré Lao"
+  }
+},
+{
+  "type": "node",
+  "id": 2364382646,
+  "lat": 16.0735785,
+  "lon": -13.8546683,
+  "tags": {
+    "capital": "8",
+    "contact:website": "http://www.galoya.org/",
+    "name": "Galoya Toucouleur",
+    "place": "town",
+    "population": "5797",
+    "source": "ARD_STL;CSE",
+    "wikidata": "Q3094862",
+    "wikipedia": "fr:Galoya Toucouleur"
+  }
+},
+{
+  "type": "node",
+  "id": 2364382657,
+  "lat": 16.2560748,
+  "lon": -14.1025559,
+  "tags": {
+    "admin_level": "8",
+    "alt_name": "Golere",
+    "capital": "8",
+    "name": "Golléré",
+    "place": "town",
+    "source": "ARD_STL;CSE",
+    "wikidata": "Q3110306",
+    "wikipedia": "fr:Golléré"
+  }
+},
+{
+  "type": "node",
+  "id": 2364382665,
+  "lat": 16.5100140,
+  "lon": -14.6474980,
+  "tags": {
+    "admin_level": "8",
+    "capital": "8",
+    "name": "Ndioum",
+    "place": "town",
+    "population": "15546",
+    "source": "ARD_STL;CSE",
+    "wikidata": "Q3337485",
+    "wikipedia": "fr:Ndioum"
+  }
+},
+{
+  "type": "node",
+  "id": 2364382675,
+  "lat": 16.5872742,
+  "lon": -14.9891140,
+  "tags": {
+    "admin_level": "8",
+    "name": "Ndiandane",
+    "place": "town",
+    "source": "ARD_STL;CSE",
+    "wikidata": "Q3337472",
+    "wikipedia": "fr:Ndiandane"
+  }
+},
+{
+  "type": "node",
+  "id": 2364382680,
+  "lat": 16.2781630,
+  "lon": -16.1405860,
+  "tags": {
+    "admin_level": "8",
+    "name": "Ross Béthio",
+    "place": "town",
+    "population": "11000",
+    "source": "ARD_STL;CSE",
+    "wikidata": "Q3442746",
+    "wikipedia": "fr:Ross Béthio"
+  }
+},
+{
+  "type": "node",
+  "id": 2364382684,
+  "lat": 16.5013048,
+  "lon": -15.8104796,
+  "tags": {
+    "admin_level": "8",
+    "name": "Rosso Sénégal",
+    "name:ar": "روصو السنغال",
+    "place": "town",
+    "postal_code": "32400",
+    "source": "ARD_STL;CSE",
+    "wikidata": "Q3442852"
+  }
+},
+{
+  "type": "node",
+  "id": 2364576432,
+  "lat": 15.9297176,
+  "lon": -16.3244454,
+  "tags": {
+    "alt_name": "Fass Ngom",
+    "name": "Fass Ngom",
+    "place": "town",
+    "source": "ARD_STL;CSE"
+  }
+},
+{
+  "type": "node",
+  "id": 2377934876,
+  "lat": 12.5074750,
+  "lon": -16.6634270,
+  "tags": {
+    "GNS:dsg_code": "PPL",
+    "GNS:dsg_string": "populated place",
+    "GNS:id": "-2267798",
+    "capital": "8",
+    "is_in:country": "Senegal",
+    "name": "Elinkine",
+    "place": "town",
+    "source": "GNS",
+    "wikidata": "Q3051019"
+  }
+},
+{
+  "type": "node",
+  "id": 2386618998,
+  "lat": 13.3173043,
+  "lon": -13.2854805,
+  "tags": {
+    "alt_name": "Diala Koto",
+    "name": "Dialacoto",
+    "place": "town"
+  }
+},
+{
+  "type": "node",
+  "id": 2386619052,
+  "lat": 13.5261544,
+  "lon": -13.5111814,
+  "tags": {
+    "capital": "7",
+    "name": "Missirah",
+    "place": "town",
+    "wikidata": "Q3316893",
+    "wikipedia": "fr:Missirah (Toubacouta)"
+  }
+},
+{
+  "type": "node",
+  "id": 2387615084,
+  "lat": 15.1992370,
+  "lon": -12.9450680,
+  "tags": {
+    "name": "Semmé",
+    "place": "town",
+    "wikidata": "Q3478453",
+    "wikipedia": "fr:Semmé"
+  }
+},
+{
+  "type": "node",
+  "id": 2393456464,
+  "lat": 13.9850495,
+  "lon": -16.2606239,
+  "tags": {
+    "name": "Passy",
+    "place": "town",
+    "postal_code": "24012",
+    "wikidata": "Q3368418",
+    "wikipedia": "fr:Passy (Sénégal)"
+  }
+},
+{
+  "type": "node",
+  "id": 2406466994,
+  "lat": 14.5591342,
+  "lon": -17.1140053,
+  "tags": {
+    "alt_name:fr": "Popenguine",
+    "name": "Popenguine-Ndayane",
+    "place": "town",
+    "postal_code": "22600",
+    "source": "Microsoft Bing orbital imagery 2013",
+    "wikidata": "Q967925",
+    "wikipedia": "fr:Popenguine-Ndayane"
+  }
+},
+{
+  "type": "node",
+  "id": 2408021017,
+  "lat": 14.4857105,
+  "lon": -17.0756047,
+  "tags": {
+    "name": "La Somone",
+    "place": "town",
+    "population": "3702",
+    "postal_code": "23000",
+    "wikidata": "Q3489976",
+    "wikipedia": "fr:Somone"
+  }
+},
+{
+  "type": "node",
+  "id": 2410110786,
+  "lat": 12.8921154,
+  "lon": -14.9400971,
+  "tags": {
+    "admin_level": "4",
+    "capital": "4",
+    "name": "Kolda",
+    "name:en": "Kolda",
+    "name:fr": "Kolda",
+    "name:ru": "Колда",
+    "place": "city",
+    "population": "63000",
+    "population:date": "2007",
+    "wikidata": "Q1011890",
+    "wikipedia": "fr:Kolda"
+  }
+},
+{
+  "type": "node",
+  "id": 2419961731,
+  "lat": 15.0216780,
+  "lon": -12.5437510,
+  "tags": {
+    "name": "Diawara",
+    "place": "town",
+    "wikidata": "Q3026446",
+    "wikipedia": "fr:Diawara (ville)"
+  }
+},
+{
+  "type": "node",
+  "id": 2425283072,
+  "lat": 14.8014836,
+  "lon": -17.3375999,
+  "tags": {
+    "name": "Malika",
+    "name:ar": "ملكة",
+    "place": "town"
+  }
+},
+{
+  "type": "node",
+  "id": 2462587943,
+  "lat": 13.6652219,
+  "lon": -14.2869042,
+  "tags": {
+    "name": "Makacolibantang",
+    "place": "town",
+    "wikidata": "Q3280637"
+  }
+},
+{
+  "type": "node",
+  "id": 2466835706,
+  "lat": 15.6485652,
+  "lon": -15.3489985,
+  "tags": {
+    "name": "Mbeuleukhé",
+    "place": "town",
+    "wikidata": "Q16663940",
+    "wikipedia": "fr:Mbeuleukhé"
+  }
+},
+{
+  "type": "node",
+  "id": 2517825265,
+  "lat": 14.4218684,
+  "lon": -16.7028171,
+  "tags": {
+    "capital": "8",
+    "ele": "26",
+    "name": "Thiadiaye",
+    "place": "town",
+    "population": "12157",
+    "postal_code": "23200",
+    "wikidata": "Q3523969",
+    "wikipedia": "fr:Thiadiaye"
+  }
+},
+{
+  "type": "node",
+  "id": 2527234933,
+  "lat": 13.9343673,
+  "lon": -16.7621899,
+  "tags": {
+    "name": "Djifer",
+    "place": "town",
+    "wikidata": "Q3032951"
+  }
+},
+{
+  "type": "node",
+  "id": 2527234935,
+  "lat": 14.0131020,
+  "lon": -16.7644620,
+  "tags": {
+    "name": "Palmarin Facao",
+    "place": "town",
+    "postal_code": "23018",
+    "wikidata": "Q3361563"
+  }
+},
+{
+  "type": "node",
+  "id": 2564232163,
+  "lat": 13.8292463,
+  "lon": -12.8727119,
+  "tags": {
+    "name": "Bani Israël",
+    "place": "town"
+  }
+},
+{
+  "type": "node",
+  "id": 2564243449,
+  "lat": 13.6767631,
+  "lon": -12.6605220,
+  "tags": {
+    "name": "Dianké Makha",
+    "place": "town",
+    "wikidata": "Q3026273",
+    "wikipedia": "fr:Dianké Makha"
+  }
+},
+{
+  "type": "node",
+  "id": 2564247717,
+  "lat": 13.6397736,
+  "lon": -12.2334972,
+  "tags": {
+    "name": "Sadatou",
+    "place": "town"
+  }
+},
+{
+  "type": "node",
+  "id": 2594253167,
+  "lat": 14.3651028,
+  "lon": -15.7453657,
+  "tags": {
+    "alt_name": "Mbos",
+    "name": "Mboss",
+    "place": "town",
+    "source": "GNS",
+    "wikidata": "Q16663944",
+    "wikipedia": "fr:Mboss"
+  }
+},
+{
+  "type": "node",
+  "id": 2594253175,
+  "lat": 14.3650647,
+  "lon": -15.1988286,
+  "tags": {
+    "capital": "8",
+    "name": "Ndioum Ngainth",
+    "place": "town"
+  }
+},
+{
+  "type": "node",
+  "id": 2599359813,
+  "lat": 13.7455710,
+  "lon": -15.7747510,
+  "tags": {
+    "name": "Nioro du Rip",
+    "place": "town",
+    "source": "Microsoft Bing orbital imagery",
+    "wikidata": "Q3090358",
+    "wikipedia": "fr:Nioro du Rip"
+  }
+},
+{
+  "type": "node",
+  "id": 2599359814,
+  "lat": 13.7632313,
+  "lon": -15.9051861,
+  "tags": {
+    "alt_name": "Taïba",
+    "capital": "8",
+    "name": "Taïba Niassène",
+    "place": "town",
+    "population": "3957",
+    "wikidata": "Q3516533",
+    "wikipedia": "fr:Taïba Niassène"
+  }
+},
+{
+  "type": "node",
+  "id": 2599876556,
+  "lat": 14.2248124,
+  "lon": -14.7418477,
+  "tags": {
+    "capital": "7",
+    "name": "Lour-Escale",
+    "place": "town",
+    "wikidata": "Q16542088",
+    "wikipedia": "fr:Communauté rurale de Lour Escale"
+  }
+},
+{
+  "type": "node",
+  "id": 2960365724,
+  "lat": 14.5015016,
+  "lon": -16.5030020,
+  "tags": {
+    "name": "Diohine",
+    "place": "town",
+    "postal_code": "23018"
+  }
+},
+{
+  "type": "node",
+  "id": 2985774788,
+  "lat": 15.0907145,
+  "lon": -12.7009144,
+  "tags": {
+    "name": "Dembakané",
+    "place": "town",
+    "wikidata": "Q3022066",
+    "wikipedia": "fr:Dembancané"
+  }
+},
+{
+  "type": "node",
+  "id": 3054766201,
+  "lat": 13.4373922,
+  "lon": -14.9488277,
+  "tags": {
+    "name": "Pata",
+    "place": "town",
+    "source": "Bing",
+    "wikidata": "Q3368612",
+    "wikipedia": "fr:Pata (Sénégal)"
+  }
+},
+{
+  "type": "node",
+  "id": 3054766471,
+  "lat": 13.2928356,
+  "lon": -14.7146536,
+  "tags": {
+    "name": "Médina Yoro Foulah",
+    "place": "town",
+    "source": "Bing",
+    "wikidata": "Q3332659",
+    "wikipedia": "fr:Médina Yoro Foulah"
+  }
+},
+{
+  "type": "node",
+  "id": 3054802328,
+  "lat": 12.8918114,
+  "lon": -14.3352310,
+  "tags": {
+    "name": "Mampatim",
+    "place": "town",
+    "population": "16000"
+  }
+},
+{
+  "type": "node",
+  "id": 3060297408,
+  "lat": 12.5570752,
+  "lon": -12.1855655,
+  "tags": {
+    "admin_level": "4",
+    "capital": "4",
+    "name": "Kédougou",
+    "name:ar": "كيدوغو",
+    "name:en": "Kedougou",
+    "name:ru": "Кедугу",
+    "name:zh": "凯杜古",
+    "place": "town",
+    "source": "Bing",
+    "wikidata": "Q586498",
+    "wikipedia": "fr:Kédougou"
+  }
+},
+{
+  "type": "node",
+  "id": 3213024805,
+  "lat": 15.5059490,
+  "lon": -15.9919614,
+  "tags": {
+    "alt_name": "Koki;Kokki",
+    "ele": "47",
+    "name": "Coki",
+    "old_name": "Madina",
+    "place": "town",
+    "population": "7124",
+    "wikidata": "Q2981937",
+    "wikipedia": "fr:Coki"
+  }
+},
+{
+  "type": "node",
+  "id": 3213025889,
+  "lat": 15.4792238,
+  "lon": -15.8677895,
+  "tags": {
+    "name": "Thiamène",
+    "place": "town",
+    "source": "Microsoft Bing orbital imagery",
+    "source:name": "http://www.lib.utexas.edu/maps/ams/west_africa/txu-oclc-6595921-nd28-2.jpg"
+  }
+},
+{
+  "type": "node",
+  "id": 3303351290,
+  "lat": 14.7202187,
+  "lon": -17.1842439,
+  "tags": {
+    "name": "Diamniadio",
+    "name:gcf": "Dyamnyaddjo",
+    "place": "town",
+    "wikidata": "Q3026080"
+  }
+},
+{
+  "type": "node",
+  "id": 3305025275,
+  "lat": 13.0948077,
+  "lon": -13.6795505,
+  "tags": {
+    "name": "Rawdatou",
+    "place": "town"
+  }
+},
+{
+  "type": "node",
+  "id": 3305026634,
+  "lat": 13.1367922,
+  "lon": -13.6715590,
+  "tags": {
+    "name": "Médina Elmi",
+    "place": "town"
+  }
+},
+{
+  "type": "node",
+  "id": 3329032836,
+  "lat": 13.6902965,
+  "lon": -16.6310073,
+  "tags": {
+    "name": "Béttenty",
+    "place": "town",
+    "population": "3886",
+    "source": "Centre de Suivi Écologique, Dakar"
+  }
+},
+{
+  "type": "node",
+  "id": 3329032897,
+  "lat": 14.4628491,
+  "lon": -16.2903363,
+  "tags": {
+    "name": "Diakhao",
+    "place": "town",
+    "postal_code": "23600",
+    "source": "Centre de Suivi Écologique, Dakar",
+    "wikidata": "Q3025927"
+  }
+},
+{
+  "type": "node",
+  "id": 3329032921,
+  "lat": 14.1892560,
+  "lon": -16.6612180,
+  "tags": {
+    "alt_name": "Dioffior",
+    "capital": "8",
+    "ele": "6",
+    "is_in:district": "Fatick",
+    "is_in:region": "Fatick",
+    "name": "Diofior",
+    "place": "town",
+    "population": "10985",
+    "postal_code": "23400",
+    "postal_code:source": "La Poste SN",
+    "source": "Centre de Suivi Écologique, Dakar",
+    "wikidata": "Q685330",
+    "wikipedia": "fr:Diofior"
+  }
+},
+{
+  "type": "node",
+  "id": 3329032931,
+  "lat": 13.8878201,
+  "lon": -16.7301303,
+  "tags": {
+    "name": "Dionewar",
+    "place": "town",
+    "postal_code": "23020",
+    "source": "Centre de Suivi Écologique, Dakar"
+  }
+},
+{
+  "type": "node",
+  "id": 3329032941,
+  "lat": 14.3672484,
+  "lon": -16.5251274,
+  "tags": {
+    "name": "Diouroup",
+    "place": "town",
+    "postal_code": "23600",
+    "source": "Centre de Suivi Écologique, Dakar"
+  }
+},
+{
+  "type": "node",
+  "id": 3329032973,
+  "lat": 14.3542132,
+  "lon": -16.0342111,
+  "tags": {
+    "name": "Fass",
+    "place": "town",
+    "population": "4553",
+    "source": "Centre de Suivi Écologique, Dakar",
+    "wikidata": "Q16635890",
+    "wikipedia": "fr:Fass"
+  }
+},
+{
+  "type": "node",
+  "id": 3329032979,
+  "lat": 14.1263545,
+  "lon": -16.4674807,
+  "tags": {
+    "name": "Foundiougne",
+    "place": "town",
+    "population": "5610",
+    "postal_code": "24025",
+    "source": "Centre de Suivi Écologique, Dakar",
+    "start_date": "1917",
+    "wikidata": "Q3079946",
+    "wikipedia": "fr:Foundiougne"
+  }
+},
+{
+  "type": "node",
+  "id": 3329033094,
+  "lat": 14.2437439,
+  "lon": -16.2738779,
+  "tags": {
+    "name": "Gandiaye",
+    "place": "town",
+    "postal_code": "23800",
+    "source": "Centre de Suivi Écologique, Dakar",
+    "wikidata": "Q3095100",
+    "wikipedia": "fr:Gandiaye"
+  }
+},
+{
+  "type": "node",
+  "id": 3329033194,
+  "lat": 13.8483253,
+  "lon": -16.0567278,
+  "tags": {
+    "name": "Keur Madiabel",
+    "place": "town",
+    "source": "Centre de Suivi Écologique, Dakar",
+    "wikidata": "Q3195629",
+    "wikipedia": "fr:Keur Madiabel"
+  }
+},
+{
+  "type": "node",
+  "id": 3329033378,
+  "lat": 14.0876390,
+  "lon": -16.0630696,
+  "tags": {
+    "name": "Koutal",
+    "place": "town"
+  }
+},
+{
+  "type": "node",
+  "id": 3329033422,
+  "lat": 14.1587600,
+  "lon": -16.0368940,
+  "tags": {
+    "name": "Kahone",
+    "place": "town",
+    "source": "Centre de Suivi Écologique, Dakar",
+    "wikidata": "Q377696",
+    "wikipedia": "fr:Kahone"
+  }
+},
+{
+  "type": "node",
+  "id": 3329033430,
+  "lat": 14.1388150,
+  "lon": -16.0763910,
+  "tags": {
+    "admin_level": "4",
+    "capital": "4",
+    "is_in": "Kaolack",
+    "is_in:country": "Senegal",
+    "name": "Kaolack",
+    "name:ar": "كاولاك",
+    "name:en": "Kaolack",
+    "name:ko": "카올라크",
+    "name:ru": "Каолак",
+    "name:uk": "Каолак",
+    "place": "city",
+    "population": "172305",
+    "postal_code": "24000",
+    "source": "Microsoft Bing orbital imagery",
+    "wikidata": "Q847677",
+    "wikipedia": "en:Kaolack"
+  }
+},
+{
+  "type": "node",
+  "id": 3329033497,
+  "lat": 14.0705064,
+  "lon": -15.9326642,
+  "tags": {
+    "capital": "8",
+    "name": "Latmingué",
+    "place": "town",
+    "source": "Centre de Suivi Écologique, Dakar"
+  }
+},
+{
+  "type": "node",
+  "id": 3329033512,
+  "lat": 14.3140539,
+  "lon": -16.6072713,
+  "tags": {
+    "alt_name": "Séssène",
+    "capital": "7",
+    "name": "Loul Séssène",
+    "place": "town",
+    "postal_code": "23400",
+    "postal_code:source": "La Poste SN",
+    "source": "Centre de Suivi Écologique, Dakar",
+    "wikidata": "Q377860",
+    "wikipedia": "fr:Séssène"
+  }
+},
+{
+  "type": "node",
+  "id": 3329033657,
+  "lat": 14.0780012,
+  "lon": -16.6908896,
+  "tags": {
+    "name": "Ndangane Campement",
+    "place": "town",
+    "postal_code": "23400",
+    "postal_code:source": "La Poste SN",
+    "source": "Centre de Suivi Écologique, Dakar",
+    "website": "http://ndangane.com"
+  }
+},
+{
+  "type": "node",
+  "id": 3329033669,
+  "lat": 14.0756055,
+  "lon": -16.1668077,
+  "tags": {
+    "name": "Ndiaffate Escale",
+    "place": "town"
+  }
+},
+{
+  "type": "node",
+  "id": 3329033767,
+  "lat": 13.9499250,
+  "lon": -16.1525840,
+  "tags": {
+    "name": "Ndiédieng",
+    "place": "town",
+    "source": "Centre de Suivi Écologique, Dakar",
+    "wikidata": "Q3337481",
+    "wikipedia": "fr:Ndiédieng"
+  }
+},
+{
+  "type": "node",
+  "id": 3329033807,
+  "lat": 13.7951050,
+  "lon": -16.1663331,
+  "tags": {
+    "capital": "8",
+    "name": "Ndramé Escale",
+    "place": "town",
+    "source": "Centre de Suivi Écologique, Dakar",
+    "wikidata": "Q16542332",
+    "wikipedia": "fr:Communauté rurale de Ndramé Escale"
+  }
+},
+{
+  "type": "node",
+  "id": 3329033877,
+  "lat": 14.4814970,
+  "lon": -16.3979430,
+  "tags": {
+    "name": "Niakhar",
+    "place": "town",
+    "postal_code": "23018",
+    "source": "Centre de Suivi Écologique, Dakar",
+    "wikidata": "Q3339440"
+  }
+},
+{
+  "type": "node",
+  "id": 3329033890,
+  "lat": 13.8567040,
+  "lon": -16.7249950,
+  "tags": {
+    "alt_name": "Niodor",
+    "capital": "7",
+    "name": "Niodior",
+    "place": "town",
+    "postal_code": "23020",
+    "source": "Centre de Suivi Écologique, Dakar",
+    "wikidata": "Q292306",
+    "wikipedia": "fr:Île de Guior"
+  }
+},
+{
+  "type": "node",
+  "id": 3329034167,
+  "lat": 14.0814118,
+  "lon": -16.4797120,
+  "tags": {
+    "name": "Soum",
+    "place": "town",
+    "source": "Centre de Suivi Écologique, Dakar",
+    "wikidata": "Q3491727",
+    "wikipedia": "fr:Soum (Sénégal)"
+  }
+},
+{
+  "type": "node",
+  "id": 3329034564,
+  "lat": 13.8006324,
+  "lon": -16.3283736,
+  "tags": {
+    "name": "Touba Mourid",
+    "place": "town",
+    "source": "Centre de Suivi Écologique, Dakar"
+  }
+},
+{
+  "type": "node",
+  "id": 3329034589,
+  "lat": 13.7584057,
+  "lon": -16.0625529,
+  "tags": {
+    "alt_name": "Wak N'gouna",
+    "name": "Wack Ngouna",
+    "place": "town",
+    "source": "Centre de Suivi Écologique, Dakar",
+    "wikidata": "Q3564944"
+  }
+},
+{
+  "type": "node",
+  "id": 3331920952,
+  "lat": 13.9150751,
+  "lon": -15.6694785,
+  "tags": {
+    "capital": "7",
+    "name": "Mabo",
+    "place": "town",
+    "wikidata": "Q3273797"
+  }
+},
+{
+  "type": "node",
+  "id": 3474468823,
+  "lat": 13.8290587,
+  "lon": -15.4049989,
+  "tags": {
+    "name": "Nganda",
+    "place": "town",
+    "wikidata": "Q7021974",
+    "wikipedia": "fr:Nganda (Sénégal)"
+  }
+},
+{
+  "type": "node",
+  "id": 3474476126,
+  "lat": 13.8148275,
+  "lon": -15.4016526,
+  "tags": {
+    "name": "Kélimane",
+    "place": "town"
+  }
+},
+{
+  "type": "node",
+  "id": 3474486717,
+  "lat": 14.0654442,
+  "lon": -15.5058832,
+  "tags": {
+    "name": "Ngodiba",
+    "place": "town"
+  }
+},
+{
+  "type": "node",
+  "id": 3475208935,
+  "lat": 15.2641251,
+  "lon": -12.8677143,
+  "tags": {
+    "name": "Waoundé",
+    "name:ar": "واوندي",
+    "place": "town",
+    "population": "9975",
+    "website": "http://www.waounde.com/",
+    "wikidata": "Q3566189",
+    "wikipedia": "fr:Waoundé"
+  }
+},
+{
+  "type": "node",
+  "id": 3564577822,
+  "lat": 14.7407477,
+  "lon": -17.1390778,
+  "tags": {
+    "name": "Sebikotane",
+    "place": "town",
+    "wikidata": "Q842200"
+  }
+},
+{
+  "type": "node",
+  "id": 3564577825,
+  "lat": 14.7722655,
+  "lon": -16.9931333,
+  "tags": {
+    "name": "FC Thies",
+    "place": "town"
+  }
+},
+{
+  "type": "node",
+  "id": 3564578896,
+  "lat": 14.7753021,
+  "lon": -16.9948680,
+  "tags": {
+    "name": "FC Pout",
+    "place": "city"
+  }
+},
+{
+  "type": "node",
+  "id": 3655651551,
+  "lat": 15.3494798,
+  "lon": -15.4809736,
+  "tags": {
+    "alt_name": "Dara, Dahra",
+    "ele": "61",
+    "name": "Dahra Djoloff",
+    "place": "town",
+    "population": "30896",
+    "wikidata": "Q3012013",
+    "wikipedia": "fr:Dahra (Sénégal)"
+  }
+},
+{
+  "type": "node",
+  "id": 3659463017,
+  "lat": 14.7605350,
+  "lon": -16.6918030,
+  "tags": {
+    "alt_name": "Kombole, Kombolé",
+    "ele": "18",
+    "name": "Khombole",
+    "place": "town",
+    "population": "12823",
+    "postal_code": "21200",
+    "wikidata": "Q2277705",
+    "wikipedia": "fr:Khombole"
+  }
+},
+{
+  "type": "node",
+  "id": 3660141300,
+  "lat": 15.1048994,
+  "lon": -16.8685636,
+  "tags": {
+    "alt_name": "Darou Khoudos",
+    "name": "Darou Khoudoss",
+    "place": "town",
+    "wikidata": "Q16541663",
+    "wikipedia": "fr:Communauté rurale de Darou Khoudoss"
+  }
+},
+{
+  "type": "node",
+  "id": 3661556417,
+  "lat": 14.7793040,
+  "lon": -17.2282610,
+  "tags": {
+    "capital": "7",
+    "ele": "22",
+    "name": "Sangalkam",
+    "place": "town",
+    "population": "4191",
+    "wikidata": "Q3472184",
+    "wikipedia": "fr:Sangalkam"
+  }
+},
+{
+  "type": "node",
+  "id": 3669752019,
+  "lat": 14.7686327,
+  "lon": -16.8070581,
+  "tags": {
+    "alt_name": "Tienaba, Cénaba",
+    "capital": "7",
+    "ele": "32",
+    "name": "Tiénaba",
+    "place": "town",
+    "population": "4000",
+    "wikidata": "Q3524790",
+    "wikipedia": "fr:Thiénaba"
+  }
+},
+{
+  "type": "node",
+  "id": 3670418935,
+  "lat": 14.6069252,
+  "lon": -16.8656891,
+  "tags": {
+    "name": "Tassette",
+    "place": "town"
+  }
+},
+{
+  "type": "node",
+  "id": 3670543271,
+  "lat": 14.5382460,
+  "lon": -16.7262160,
+  "tags": {
+    "alt_name": "N'Diaganiao",
+    "capital": "7",
+    "name": "Ndiaganiao",
+    "place": "town",
+    "postal_code": "23012",
+    "wikidata": "Q475474",
+    "wikipedia": "fr:Ndiaganiao"
+  }
+},
+{
+  "type": "node",
+  "id": 3671850634,
+  "lat": 14.7897821,
+  "lon": -16.6157953,
+  "tags": {
+    "capital": "8",
+    "name": "Réfane",
+    "place": "town"
+  }
+},
+{
+  "type": "node",
+  "id": 3679532714,
+  "lat": 14.8039119,
+  "lon": -17.1840413,
+  "tags": {
+    "alt_name:fr": "Bambilor",
+    "name": "Bambylor",
+    "place": "town"
+  }
+},
+{
+  "type": "node",
+  "id": 3715459567,
+  "lat": 13.6947756,
+  "lon": -15.8261492,
+  "tags": {
+    "alt_name": "Prokhane",
+    "capital": "8",
+    "name": "Porokhane",
+    "place": "town",
+    "wikidata": "Q3398214",
+    "wikipedia": "fr:Porokhane"
+  }
+},
+{
+  "type": "node",
+  "id": 3715513573,
+  "lat": 14.5532687,
+  "lon": -16.1672259,
+  "tags": {
+    "name": "Darou Salam",
+    "place": "town",
+    "source": "Microsoft Bing orbital imagery"
+  }
+},
+{
+  "type": "node",
+  "id": 3723246967,
+  "lat": 15.1127338,
+  "lon": -16.1942437,
+  "tags": {
+    "name": "Mbacké Kadjor",
+    "place": "town",
+    "source": "Microsoft Bing orbital imagery"
+  }
+},
+{
+  "type": "node",
+  "id": 3742804925,
+  "lat": 13.8027881,
+  "lon": -14.8020923,
+  "tags": {
+    "capital": "8",
+    "name": "Kaba",
+    "place": "town"
+  }
+},
+{
+  "type": "node",
+  "id": 3743360198,
+  "lat": 14.2800312,
+  "lon": -14.9287574,
+  "tags": {
+    "name": "Ngainthe Pathè",
+    "place": "town"
+  }
+},
+{
+  "type": "node",
+  "id": 3743879210,
+  "lat": 14.2392704,
+  "lon": -15.0858066,
+  "tags": {
+    "name": "Pafa",
+    "place": "town"
+  }
+},
+{
+  "type": "node",
+  "id": 3754583214,
+  "lat": 13.8076276,
+  "lon": -14.6181192,
+  "tags": {
+    "name": "Bamba Thialène",
+    "place": "town",
+    "wikidata": "Q2881755"
+  }
+},
+{
+  "type": "node",
+  "id": 3765062010,
+  "lat": 12.8507884,
+  "lon": -12.3543471,
+  "tags": {
+    "name": "Mako",
+    "place": "town"
+  }
+},
+{
+  "type": "node",
+  "id": 3765414281,
+  "lat": 12.9530988,
+  "lon": -13.7496671,
+  "tags": {
+    "name": "Linkéring",
+    "place": "town"
+  }
+},
+{
+  "type": "node",
+  "id": 3772239689,
+  "lat": 13.3154839,
+  "lon": -15.6334698,
+  "tags": {
+    "name": "Ndiamacouta",
+    "place": "town",
+    "wikidata": "Q16666236",
+    "wikipedia": "fr:Ndiamacouta"
+  }
+},
+{
+  "type": "node",
+  "id": 3772829341,
+  "lat": 12.9134614,
+  "lon": -14.1420352,
+  "tags": {
+    "capital": "8",
+    "name": "Diaobé-Kabendou",
+    "place": "town",
+    "wikidata": "Q3026301",
+    "wikipedia": "fr:Diaobé-Kabendou"
+  }
+},
+{
+  "type": "node",
+  "id": 3773230078,
+  "lat": 12.7599688,
+  "lon": -13.9625517,
+  "tags": {
+    "name": "Pakour",
+    "place": "town"
+  }
+},
+{
+  "type": "node",
+  "id": 3777963186,
+  "lat": 12.6639090,
+  "lon": -16.1709700,
+  "tags": {
+    "capital": "8",
+    "name": "Coubalan",
+    "place": "town",
+    "wikidata": "Q2998652",
+    "wikipedia": "fr:Coubalan"
+  }
+},
+{
+  "type": "node",
+  "id": 3790149293,
+  "lat": 12.3559760,
+  "lon": -16.7166830,
+  "tags": {
+    "capital": "7",
+    "name": "Kabrousse",
+    "place": "town",
+    "wikidata": "Q3191684",
+    "wikipedia": "fr:Kabrousse"
+  }
+},
+{
+  "type": "node",
+  "id": 3856697065,
+  "lat": 12.7656253,
+  "lon": -15.1055081,
+  "tags": {
+    "name": "Saré Yoba Diéga",
+    "place": "town",
+    "population": "1440",
+    "wikidata": "Q3473754",
+    "wikipedia": "fr:Saré Yoba Diéga"
+  }
+},
+{
+  "type": "node",
+  "id": 4051153290,
+  "lat": 14.2878358,
+  "lon": -16.9166622,
+  "tags": {
+    "alt_name": "Pointe Sarène",
+    "name": "Pointe-Sarène",
+    "place": "town"
+  }
+},
+{
+  "type": "node",
+  "id": 4065286711,
+  "lat": 15.5892990,
+  "lon": -15.3425680,
+  "tags": {
+    "alt_name": "Yang Yang",
+    "capital": "7",
+    "name": "Yang-Yang",
+    "place": "town",
+    "ref": "B127",
+    "wikidata": "Q3571533",
+    "wikipedia": "fr:Yang-Yang"
+  }
+},
+{
+  "type": "node",
+  "id": 4069601030,
+  "lat": 15.3993037,
+  "lon": -15.6620023,
+  "tags": {
+    "capital": "8",
+    "name": "Boulal",
+    "place": "town"
+  }
+},
+{
+  "type": "node",
+  "id": 4118232608,
+  "lat": 15.1241958,
+  "lon": -13.6556955,
+  "tags": {
+    "name": "Oudalaye",
+    "place": "town"
+  }
+},
+{
+  "type": "node",
+  "id": 4118803689,
+  "lat": 14.8774960,
+  "lon": -12.9309245,
+  "tags": {
+    "name": "Ndiot",
+    "place": "town"
+  }
+},
+{
+  "type": "node",
+  "id": 4174075624,
+  "lat": 15.0578209,
+  "lon": -12.7452806,
+  "tags": {
+    "name": "Bokiladji",
+    "place": "town",
+    "wikidata": "Q16541597"
+  }
+},
+{
+  "type": "node",
+  "id": 4174075639,
+  "lat": 14.9460108,
+  "lon": -12.7340502,
+  "tags": {
+    "name": "Ganguel Maka",
+    "place": "town",
+    "source": "http://www.basegeo.gouv.sn/-Donnees-vectorielles-au-1-50-000-.html"
+  }
+},
+{
+  "type": "node",
+  "id": 4174075651,
+  "lat": 14.9343507,
+  "lon": -12.6648480,
+  "tags": {
+    "name": "Kawal",
+    "place": "town",
+    "source": "http://www.basegeo.gouv.sn/-Donnees-vectorielles-au-1-50-000-.html"
+  }
+},
+{
+  "type": "node",
+  "id": 4278149037,
+  "lat": 12.8495500,
+  "lon": -15.2481506,
+  "tags": {
+    "alt_name:fr": "Diana Malari",
+    "name": "Diannah Malary",
+    "place": "town",
+    "wikidata": "Q3026279",
+    "wikipedia": "fr:Diannah Malary"
+  }
+},
+{
+  "type": "node",
+  "id": 4388033196,
+  "lat": 14.7591593,
+  "lon": -16.5802925,
+  "tags": {
+    "name": "Nderep",
+    "place": "town",
+    "source": "GeoSenegal"
+  }
+},
+{
+  "type": "node",
+  "id": 4388033201,
+  "lat": 14.7658692,
+  "lon": -16.5957308,
+  "tags": {
+    "name": "Bokhe",
+    "place": "town",
+    "source": "GeoSenegal"
+  }
+},
+{
+  "type": "node",
+  "id": 4516540198,
+  "lat": 14.9374644,
+  "lon": -15.0585390,
+  "tags": {
+    "name": "Thiel",
+    "place": "town"
+  }
+},
+{
+  "type": "node",
+  "id": 4605102505,
+  "lat": 15.5705814,
+  "lon": -14.6462980,
+  "tags": {
+    "name": "Lougré Thioly",
+    "place": "town"
+  }
+},
+{
+  "type": "node",
+  "id": 4605110270,
+  "lat": 15.2669605,
+  "lon": -14.4642510,
+  "tags": {
+    "name": "Younoferé",
+    "place": "town"
+  }
+},
+{
+  "type": "node",
+  "id": 4671950017,
+  "lat": 12.9980832,
+  "lon": -16.7213710,
+  "tags": {
+    "GDN:dsg_code": "PPL",
+    "GNS:dsg_string": "populated place",
+    "GNS:id": "-2265082",
+    "is_in:country": "Senegal",
+    "name": "Abene",
+    "place": "town",
+    "source": "GNS",
+    "wikidata": "Q2822159"
+  }
+},
+{
+  "type": "node",
+  "id": 4841785093,
+  "lat": 14.6874624,
+  "lon": -17.2286936,
+  "tags": {
+    "name": "Soowou Saloum",
+    "place": "town"
+  }
+},
+{
+  "type": "node",
+  "id": 5186041066,
+  "lat": 15.3660843,
+  "lon": -16.1721647,
+  "tags": {
+    "name": "Ndiob",
+    "place": "town",
+    "wikidata": "Q3337477",
+    "wikipedia": "fr:Ndiob"
+  }
+},
+{
+  "type": "node",
+  "id": 5259983366,
+  "lat": 12.6321326,
+  "lon": -12.8178662,
+  "tags": {
+    "name": "Salemata",
+    "place": "town",
+    "population": "5000",
+    "wikidata": "Q3469700",
+    "wikipedia": "fr:Salemata"
+  }
+},
+{
+  "type": "node",
+  "id": 5459389911,
+  "lat": 15.2980838,
+  "lon": -13.9623923,
+  "tags": {
+    "name": "Ranérou",
+    "place": "town",
+    "wikidata": "Q3419053",
+    "wikipedia": "fr:Ranérou"
+  }
+},
+{
+  "type": "node",
+  "id": 5922517861,
+  "lat": 15.8751321,
+  "lon": -14.3248147,
+  "tags": {
+    "alt_name": "Guay kadar",
+    "name": "Gueye Kadar",
+    "place": "town",
+    "source": "GNS"
+  }
+},
+{
+  "type": "node",
+  "id": 6318645069,
+  "lat": 14.4411148,
+  "lon": -17.0148303,
+  "tags": {
+    "loc_name": "Saly",
+    "name": "Saly Portudal",
+    "name:gcf": "Sali",
+    "place": "town",
+    "postal_code": "23002",
+    "wikidata": "Q2654892",
+    "wikipedia": "fr:Saly Portudal"
+  }
+},
+{
+  "type": "node",
+  "id": 8061102228,
+  "lat": 14.8031907,
+  "lon": -16.5332840,
+  "tags": {
+    "name": "Lambaye",
+    "place": "town",
+    "wikidata": "Q3216606"
+  }
+},
+{
+  "type": "node",
+  "id": 8392483829,
+  "lat": 12.6936619,
+  "lon": -14.7405968,
+  "tags": {
+    "name": "Salikégné",
+    "place": "town",
+    "population": "686",
+    "wikidata": "Q3469766",
+    "wikipedia": "fr:Salikégné"
+  }
+},
+{
+  "type": "node",
+  "id": 8489955170,
+  "lat": 13.8185881,
+  "lon": -14.4397903,
+  "tags": {
+    "name": "Méréto",
+    "place": "town"
+  }
+},
+{
+  "type": "node",
+  "id": 8607597426,
+  "lat": 14.6303747,
+  "lon": -16.2891527,
+  "tags": {
+    "name": "Ngohe",
+    "place": "town"
+  }
+},
+{
+  "type": "node",
+  "id": 8656916834,
+  "lat": 15.2844289,
+  "lon": -12.9619263,
+  "tags": {
+    "name": "Orkadiere",
+    "place": "town",
+    "wikidata": "Q3356422"
+  }
+},
+{
+  "type": "node",
+  "id": 8928159059,
+  "lat": 14.7705679,
+  "lon": -17.2823744,
+  "tags": {
+    "name": "Jaxaay",
+    "place": "town",
+    "wikidata": "Q16645100",
+    "wikipedia": "fr:Jaxaay-Parcelles-Niakoul Rab"
+  }
+},
+{
+  "type": "node",
+  "id": 8929811535,
+  "lat": 14.7415421,
+  "lon": -17.3261473,
+  "tags": {
+    "name": "Mbao",
+    "place": "town",
+    "population": "29571",
+    "wikidata": "Q3303488",
+    "wikipedia": "fr:Mbao"
+  }
+},
+{
+  "type": "node",
+  "id": 8929811542,
+  "lat": 14.7560561,
+  "lon": -17.3515872,
+  "tags": {
+    "name": "Diamaguène-Sicap Mbao",
+    "place": "town",
+    "population": "105782",
+    "wikidata": "Q3026043",
+    "wikipedia": "fr:Diamaguène Sicap Mbao"
+  }
+},
+{
+  "type": "node",
+  "id": 8929811543,
+  "lat": 14.7473433,
+  "lon": -17.3687784,
+  "tags": {
+    "name": "Thiaroye",
+    "name:ar": "تيارو",
+    "name:en": "Tiaroye",
+    "name:fa": "تیارو",
+    "name:fr": "Thiaroye",
+    "place": "town",
+    "population": "179789",
+    "wikidata": "Q3523983",
+    "wikipedia": "fr:Thiaroye"
+  }
+},
+{
+  "type": "node",
+  "id": 8932492327,
+  "lat": 13.9543836,
+  "lon": -15.2871238,
+  "tags": {
+    "name": "Diokoul Mbelbouck",
+    "place": "town"
+  }
+},
+{
+  "type": "node",
+  "id": 8979095793,
+  "lat": 14.4350606,
+  "lon": -14.4917100,
+  "tags": {
+    "name": "Payar",
+    "place": "town",
+    "wikipedia": "fr:Payar"
+  }
+},
+{
+  "type": "node",
+  "id": 8984033937,
+  "lat": 14.1582796,
+  "lon": -16.8355227,
+  "tags": {
+    "name": "Joal-Fadiouth",
+    "place": "town",
+    "wikidata": "Q1340331",
+    "wikipedia": "fr:Joal-Fadiouth"
+  }
+},
+{
+  "type": "node",
+  "id": 8984287143,
+  "lat": 15.7747608,
+  "lon": -13.6617563,
+  "tags": {
+    "name": "Liou",
+    "place": "town"
+  }
+},
+{
+  "type": "node",
+  "id": 8987047226,
+  "lat": 15.8338486,
+  "lon": -14.8090203,
+  "tags": {
+    "name": "Labgar",
+    "place": "town"
+  }
+},
+{
+  "type": "node",
+  "id": 8989386711,
+  "lat": 14.7757714,
+  "lon": -17.3570866,
+  "tags": {
+    "name": "Yeumbeul",
+    "place": "town"
+  }
+},
+{
+  "type": "node",
+  "id": 9839117203,
+  "lat": 15.6188160,
+  "lon": -14.3879056,
+  "tags": {
+    "name": "Ndiayene Peulh",
+    "place": "town"
+  }
+},
+{
+  "type": "node",
+  "id": 10156771436,
+  "lat": 15.4451851,
+  "lon": -13.1310339,
+  "tags": {
+    "name": "Soringho",
+    "place": "town"
+  }
+},
+{
+  "type": "node",
+  "id": 13426561852,
+  "lat": 15.0603821,
+  "lon": -16.8070669,
+  "tags": {
+    "name": "Ngakham 2",
+    "place": "town"
+  }
+},
+{
+  "type": "node",
+  "id": 13426577054,
+  "lat": 14.8111363,
+  "lon": -17.1709789,
+  "tags": {
+    "name": "Gorom2",
+    "place": "town"
+  }
+}
+
+  ]
+}
